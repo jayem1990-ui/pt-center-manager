@@ -44,6 +44,7 @@ assets/
   app-schedule.png  앱 주간 일정 화면 스크린샷
   guide-1.jpg ~ guide-4.jpg  5분 시작 가이드 카드뉴스 (안내 페이지 5분 시작 가이드 섹션)
   demo-reel.mp4     30초 미리보기 릴스 영상 (안내 페이지 30초 미리보기 섹션)
+  demo-reel-poster.jpg  위 영상의 첫 타이틀 화면 포스터 (406×720)
 app/
   index.html    PT센터 매니저 앱 (정적 HTML + PWA)
   sw.js         오프라인 캐시 서비스 워커
