@@ -25,7 +25,7 @@
 4. (선택) PC·폰 동기화 — 내 구글 계정에 Apps Script 웹 앱을 배포해 연결
 5. (선택) 안드로이드 크롬: 메뉴 → "홈 화면에 추가" / 아이폰 사파리: 공유 → "홈 화면에 추가"
 
-자세한 동기화 순서는 [안내 페이지](https://jayem1990-ui.github.io/pt-center-manager/#sync)에 있습니다.
+카드뉴스 이미지 4장으로 한눈에 보려면 [5분 시작 가이드](https://jayem1990-ui.github.io/pt-center-manager/#guide)를, 자세한 동기화 순서는 [안내 페이지](https://jayem1990-ui.github.io/pt-center-manager/#sync)에 있습니다.
 
 ## 개인정보·보안 설계
 
@@ -42,6 +42,7 @@ index.html      소개·시작 안내 페이지 (GitHub Pages 루트)
 assets/
   app-home.png      앱 홈 화면 스크린샷 (안내 페이지 미리보기용)
   app-schedule.png  앱 주간 일정 화면 스크린샷
+  guide-1.jpg ~ guide-4.jpg  5분 시작 가이드 카드뉴스 (안내 페이지 5분 시작 가이드 섹션)
 app/
   index.html    PT센터 매니저 앱 (정적 HTML + PWA)
   sw.js         오프라인 캐시 서비스 워커

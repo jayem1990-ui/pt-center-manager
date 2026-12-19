@@ -35,6 +35,14 @@ code{background:#eef0f4;padding:1px 6px;border-radius:6px;font-size:14px}
 .shot{margin:14px 0 0;background:#fff;border:1px solid var(--l);border-radius:16px;padding:10px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
 .shot a{display:block}.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--l)}
 .shot figcaption{font-size:14px;color:var(--m);padding:10px 6px 4px}.shot figcaption b{color:var(--t)}
+.guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(min-width:640px){.guide{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.guide figure{margin:0;background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;box-shadow:0 10px 24px rgba(37,99,235,.07);display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.guide figure:hover{border-color:var(--b);box-shadow:0 14px 28px rgba(37,99,235,.14)}
+.guide a{display:block;text-decoration:none;color:inherit;cursor:zoom-in}
+.guide img{display:block;width:100%;height:auto;border-bottom:1px solid var(--l)}
+.guide figcaption{padding:10px 12px 12px;font-size:13px;line-height:1.5;color:var(--m);flex:1}
+.guide figcaption b{display:block;color:var(--t);font-size:15px;margin-bottom:2px}
 .jump a{color:var(--b);font-weight:700}
 .contact{background:#fff;border:1px solid var(--l);border-radius:16px;padding:22px 20px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
 footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
@@ -44,7 +52,7 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 <h1>PT센터 매니저<br><span style="color:var(--b)">매출·일정·회원 관리를 한 화면에서</span></h1>
 <p class="m">소규모 센터를 직접 운영하며 쓰려고 만든 관리 앱을 무료로 공개해요. 횟수권·회원제로 운영하는 PT·필라테스·요가·개인 레슨 사장님께 잘 맞아요. 엑셀·메모장에 흩어진 결제, 수업 일정, 회원 연락을 한곳에서 챙길 수 있어요.</p>
 <a class="cta" href="app/">무료 바로 시작하기</a><a class="cta s" href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM으로 도입·맞춤 세팅 문의</a>
-<p class="m jump" style="margin-top:14px;font-size:14px">설치·가입·결제 없이 무료예요. 먼저 둘러보고 싶다면 <a href="#preview">실제 화면 미리보기</a> · <a href="#start">5분 시작 방법</a></p>
+<p class="m jump" style="margin-top:14px;font-size:14px">설치·가입·결제 없이 무료예요. 먼저 둘러보고 싶다면 <a href="#preview">실제 화면 미리보기</a> · <a href="#guide">5분 시작 가이드</a></p>
 </div></header>
 
 <main class="w">
@@ -62,6 +70,15 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 <figure class="shot"><a href="assets/app-home.png" target="_blank" rel="noopener"><img src="assets/app-home.png" alt="PT센터 매니저 홈 화면 — 이번 달 매출, 오늘 수업, 오늘 할 일" width="1920" height="945" loading="lazy"></a><figcaption><b>홈 대시보드</b> — 이번 달 매출·신규 등록·재등록률·관리 누락을 한눈에 보고, 오늘 수업과 오늘 할 일을 바로 처리해요.</figcaption></figure>
 <figure class="shot"><a href="assets/app-schedule.png" target="_blank" rel="noopener"><img src="assets/app-schedule.png" alt="PT센터 매니저 주간 일정 화면 — 주간 시간표와 챙길 회원" width="1920" height="945" loading="lazy"></a><figcaption><b>주간 일정</b> — 시간표에서 예약을 확인하고 빈칸을 눌러 바로 예약해요. 잔여·만기·미수 회원을 옆에 모아 보여줘요.</figcaption></figure>
 </section>
+
+<section id="guide"><h2>5분 시작 가이드</h2>
+<p class="m">카드뉴스로 한눈에 보는 시작 순서예요. 1단계는 샘플 데이터로 먼저 둘러보기, 2단계는 쓰던 시트를 복사해 붙여넣기, 3단계는 센터 정보 입력과 동기화·백업까지. 이미지를 누르면 원본 크기로 열려요.</p>
+<div class="guide">
+<figure><a href="assets/guide-1.jpg" target="_blank" rel="noopener" title="guide-1.jpg 원본 크기로 열기"><img src="assets/guide-1.jpg" alt="5분 시작 가이드 1/5 표지 — 엑셀 쓰던 사장님, 5분이면 옮겨요. 준비물은 폰 또는 PC 브라우저 하나, 설치·가입 필요 없음" width="1080" height="1350" loading="lazy"></a><figcaption><b>1 · 시작 가이드</b>폰이나 PC 브라우저 하나면 준비 끝.</figcaption></figure>
+<figure><a href="assets/guide-2.jpg" target="_blank" rel="noopener" title="guide-2.jpg 원본 크기로 열기"><img src="assets/guide-2.jpg" alt="5분 시작 가이드 2/5 STEP 1 먼저 구경 — 샘플 데이터로 먼저 둘러보세요. 샘플은 버튼 한 번으로 지워져요" width="1080" height="1350" loading="lazy"></a><figcaption><b>2 · STEP 1 먼저 구경</b>샘플 데이터로 기능부터 눌러 보세요.</figcaption></figure>
+<figure><a href="assets/guide-3.jpg" target="_blank" rel="noopener" title="guide-3.jpg 원본 크기로 열기"><img src="assets/guide-3.jpg" alt="5분 시작 가이드 3/5 STEP 2 내 데이터 — 쓰던 시트를 복사해서 붙여넣기. 회원 → 결제 → 비용 순서, 머리글까지 같이 복사" width="1080" height="1350" loading="lazy"></a><figcaption><b>3 · STEP 2 내 데이터</b>쓰던 시트를 머리글까지 복사해 붙여넣어요.</figcaption></figure>
+<figure><a href="assets/guide-4.jpg" target="_blank" rel="noopener" title="guide-4.jpg 원본 크기로 열기"><img src="assets/guide-4.jpg" alt="5분 시작 가이드 4/5 STEP 3 마무리 — 이 3가지만 하면 세팅 끝. 센터 이름·목표 매출 입력, 홈 화면에 추가, 구글 계정 연동(선택), 백업은 주 1회" width="1080" height="1350" loading="lazy"></a><figcaption><b>4 · STEP 3 마무리</b>센터 정보 입력·홈 화면 추가·동기화, 3가지만.</figcaption></figure>
+</div></section>
 
 <section id="start"><h2>시작 방법 (5분)</h2>
 <ol class="st">
