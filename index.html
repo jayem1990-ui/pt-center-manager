@@ -35,6 +35,9 @@ code{background:#eef0f4;padding:1px 6px;border-radius:6px;font-size:14px}
 .shot{margin:14px 0 0;background:#fff;border:1px solid var(--l);border-radius:16px;padding:10px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
 .shot a{display:block}.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--l)}
 .shot figcaption{font-size:14px;color:var(--m);padding:10px 6px 4px}.shot figcaption b{color:var(--t)}
+.reel{margin:14px auto 0;max-width:340px;background:#fff;border:1px solid var(--l);border-radius:16px;padding:10px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:406/720;border-radius:10px;border:1px solid var(--l);background:#0f172a;object-fit:cover}
+.reel figcaption{font-size:14px;color:var(--m);padding:10px 6px 4px;line-height:1.55}.reel figcaption b{color:var(--t)}
 .guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
 @media(min-width:640px){.guide{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .guide figure{margin:0;background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;box-shadow:0 10px 24px rgba(37,99,235,.07);display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
@@ -52,10 +55,21 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 <h1>PT센터 매니저<br><span style="color:var(--b)">매출·일정·회원 관리를 한 화면에서</span></h1>
 <p class="m">소규모 센터를 직접 운영하며 쓰려고 만든 관리 앱을 무료로 공개해요. 횟수권·회원제로 운영하는 PT·필라테스·요가·개인 레슨 사장님께 잘 맞아요. 엑셀·메모장에 흩어진 결제, 수업 일정, 회원 연락을 한곳에서 챙길 수 있어요.</p>
 <a class="cta" href="app/">무료 바로 시작하기</a><a class="cta s" href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM으로 도입·맞춤 세팅 문의</a>
-<p class="m jump" style="margin-top:14px;font-size:14px">설치·가입·결제 없이 무료예요. 먼저 둘러보고 싶다면 <a href="#preview">실제 화면 미리보기</a> · <a href="#guide">5분 시작 가이드</a></p>
+<p class="m jump" style="margin-top:14px;font-size:14px">설치·가입·결제 없이 무료예요. 먼저 둘러보고 싶다면 <a href="#reel">30초 미리보기</a> · <a href="#preview">실제 화면 미리보기</a> · <a href="#guide">5분 시작 가이드</a></p>
 </div></header>
 
 <main class="w">
+<section id="reel"><h2>30초 미리보기</h2>
+<p class="m">관리 앱 시작 3단계 — 회원 등록, 결제 입력, 수업 예약 — 를 30초 영상으로 먼저 볼 수 있어요. 재생 버튼을 누르면 소리와 함께 재생돼요.</p>
+<figure class="reel">
+<video controls playsinline preload="metadata" poster="assets/app-home.png" width="406" height="720" aria-label="PT센터 매니저 30초 미리보기 — 회원 등록, 결제 입력, 수업 예약 3단계">
+<source src="assets/demo-reel.mp4" type="video/mp4">
+동영상을 재생할 수 없는 브라우저예요. <a href="assets/demo-reel.mp4">demo-reel.mp4</a>를 내려받아 재생해 주세요.
+</video>
+<figcaption><b>30초 미리보기</b> — ① 회원 등록(이름·연락처만 입력) → ② 결제 입력(금액 자동 계산) → ③ 수업 예약(반복 예약도 한 번에)</figcaption>
+</figure>
+</section>
+
 <section><h2>이런 걸 도와줘요</h2><div class="g">
 <div class="c"><h3>📊 매출 한눈에</h3><p class="m">월 매출, 목표 달성률, 미수금, 비용과 순이익을 자동으로 계산해요.</p></div>
 <div class="c"><h3>🗓 수업 일정</h3><p class="m">주간 예약, 반복 예약, 수업 완료 시 잔여 횟수 자동 차감.</p></div>
