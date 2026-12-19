@@ -32,13 +32,19 @@ details{background:#fff;border:1px solid var(--l);border-radius:12px;padding:12p
 details p{margin:8px 0 0;color:var(--m)}
 code{background:#eef0f4;padding:1px 6px;border-radius:6px;font-size:14px}
 .note{background:#fff7e6;border:1px solid #f3d9a4;border-radius:12px;padding:12px 16px;font-size:14px}
+.shot{margin:14px 0 0;background:#fff;border:1px solid var(--l);border-radius:16px;padding:10px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
+.shot a{display:block}.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--l)}
+.shot figcaption{font-size:14px;color:var(--m);padding:10px 6px 4px}.shot figcaption b{color:var(--t)}
+.jump a{color:var(--b);font-weight:700}
+.contact{background:#fff;border:1px solid var(--l);border-radius:16px;padding:22px 20px;box-shadow:0 10px 24px rgba(37,99,235,.07)}
 footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 </style></head><body>
 <header class="h"><div class="w">
 <span class="tag">무료 · 설치 없이 바로 사용</span>
 <h1>PT센터 매니저<br><span style="color:var(--b)">매출·일정·회원 관리를 한 화면에서</span></h1>
 <p class="m">소규모 센터를 직접 운영하며 쓰려고 만든 관리 앱을 무료로 공개해요. 횟수권·회원제로 운영하는 PT·필라테스·요가·개인 레슨 사장님께 잘 맞아요. 엑셀·메모장에 흩어진 결제, 수업 일정, 회원 연락을 한곳에서 챙길 수 있어요.</p>
-<a class="cta" href="app/">앱 열어보기</a><a class="cta s" href="#start">시작 방법 보기</a>
+<a class="cta" href="app/">무료 바로 시작하기</a><a class="cta s" href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM으로 도입·맞춤 세팅 문의</a>
+<p class="m jump" style="margin-top:14px;font-size:14px">설치·가입·결제 없이 무료예요. 먼저 둘러보고 싶다면 <a href="#preview">실제 화면 미리보기</a> · <a href="#start">5분 시작 방법</a></p>
 </div></header>
 
 <main class="w">
@@ -50,6 +56,12 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 <div class="c"><h3>🔁 재등록률</h3><p class="m">최근 3개월 만기 대비 재등록 비율을 자동 집계해요.</p></div>
 <div class="c"><h3>☁ PC·폰 동기화</h3><p class="m">내 구글 계정에 데이터를 저장해서 여러 기기에서 같이 써요. (선택)</p></div>
 </div></section>
+
+<section id="preview"><h2>실제 화면 미리보기</h2>
+<p class="m">샘플 데이터로 둘러본 실제 앱 화면이에요. 홈에서 오늘 수업·매출·챙길 일을 한 번에 보고, 주간 일정표에서 예약을 관리해요. 이미지를 누르면 크게 볼 수 있어요.</p>
+<figure class="shot"><a href="assets/app-home.png" target="_blank" rel="noopener"><img src="assets/app-home.png" alt="PT센터 매니저 홈 화면 — 이번 달 매출, 오늘 수업, 오늘 할 일" width="1920" height="945" loading="lazy"></a><figcaption><b>홈 대시보드</b> — 이번 달 매출·신규 등록·재등록률·관리 누락을 한눈에 보고, 오늘 수업과 오늘 할 일을 바로 처리해요.</figcaption></figure>
+<figure class="shot"><a href="assets/app-schedule.png" target="_blank" rel="noopener"><img src="assets/app-schedule.png" alt="PT센터 매니저 주간 일정 화면 — 주간 시간표와 챙길 회원" width="1920" height="945" loading="lazy"></a><figcaption><b>주간 일정</b> — 시간표에서 예약을 확인하고 빈칸을 눌러 바로 예약해요. 잔여·만기·미수 회원을 옆에 모아 보여줘요.</figcaption></figure>
+</section>
 
 <section id="start"><h2>시작 방법 (5분)</h2>
 <ol class="st">
@@ -80,10 +92,13 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--m)}
 <details><summary>동기화가 안 돼요</summary><p>① 배포 후 웹 앱 URL(…/exec)을 넣었는지 ② 액세스 권한이 “모든 사용자”인지 ③ 스크립트 수정 후 “새 배포”를 했는지 ④ 앱의 스크립트를 복사한 뒤 바뀌지 않았는지 확인하세요. 그래도 안 되면 스크립트를 다시 복사해 새로 배포하세요.</p></details>
 <details><summary>아이폰에서도 되나요?</summary><p>사파리에서 열고 “홈 화면에 추가”하면 돼요. 단, 사파리는 오래 안 쓰면 저장 데이터를 정리할 수 있어서 백업이나 동기화를 꼭 켜 두세요.</p></details>
 <details><summary>세무·회계 자료로 써도 되나요?</summary><p>입력한 값을 계산한 참고용 수치예요. 세무 신고용 자료는 별도로 확인하세요.</p></details>
-<details><summary>기능 요청이나 오류 제보는 어디로?</summary><p>제작자 인스타그램 <a href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM</a>으로 남겨 주세요. 모든 요청에 답하거나 반영하지 못할 수 있어요.</p></details>
+<details><summary>도입·맞춤 세팅 문의나 기능 요청은 어디로?</summary><p>제작자 인스타그램 <a href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM</a>으로 남겨 주세요. 쓰던 구글시트를 앱에 맞게 정리하는 일, 동기화 설정, 센터에 맞춘 항목 조정 같은 도입·맞춤 세팅도 문의할 수 있어요. 모든 요청에 답하거나 반영하지 못할 수 있어요.</p></details>
 </section>
 
-<section style="border:0"><h2>지금 바로 써보세요</h2><a class="cta" href="app/">앱 열어보기</a></section>
+<section id="contact" style="border:0"><div class="contact"><h2>무료로 바로 시작하거나, 도입·맞춤 세팅을 문의하세요</h2>
+<p class="m">앱은 설치·가입·결제 없이 지금 바로 쓸 수 있어요. “쓰던 구글시트를 옮겨 주세요”, “우리 센터 항목에 맞게 세팅해 주세요”, “PC·폰 동기화를 같이 설정해 주세요” 같은 요청은 인스타그램 DM으로 편하게 보내 주세요.</p>
+<a class="cta" href="app/" style="margin-left:0">무료 바로 시작하기</a><a class="cta s" href="https://www.instagram.com/nbfitst/" target="_blank" rel="noopener">@nbfitst DM으로 도입·맞춤 세팅 문의</a>
+</div></section>
 </main>
 
 <footer><div class="w"><b>이용 안내</b><br>이 앱은 무료로 제공되는 도구이며 별도 보증이 없어요. 회원 이름·연락처·건강 관련 메모는 민감한 개인정보이므로 꼭 필요한 정보만 입력하고 관리 책임은 사용자에게 있어요. 데이터 손실에 대비해 정기적으로 백업하세요. 개인정보는 제작자에게 전송되지 않아요.</div></footer>

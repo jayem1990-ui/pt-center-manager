@@ -39,6 +39,9 @@
 
 ```
 index.html      소개·시작 안내 페이지 (GitHub Pages 루트)
+assets/
+  app-home.png      앱 홈 화면 스크린샷 (안내 페이지 미리보기용)
+  app-schedule.png  앱 주간 일정 화면 스크린샷
 app/
   index.html    PT센터 매니저 앱 (정적 HTML + PWA)
   sw.js         오프라인 캐시 서비스 워커
@@ -54,5 +57,5 @@ LICENSE         MIT 라이선스
 
 ## 문의
 
-기능 요청·오류 제보는 인스타그램 [@nbfitst](https://www.instagram.com/nbfitst/) DM으로 남겨 주세요.
+도입·맞춤 세팅 문의, 기능 요청, 오류 제보는 인스타그램 [@nbfitst](https://www.instagram.com/nbfitst/) DM으로 남겨 주세요.
 모든 요청에 답하거나 반영하지 못할 수 있습니다.
