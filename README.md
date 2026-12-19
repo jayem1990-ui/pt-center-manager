@@ -54,5 +54,5 @@ LICENSE         MIT 라이선스
 
 ## 문의
 
-기능 요청·오류 제보는 인스타그램 [@nbfitst2](https://www.instagram.com/nbfitst2/) DM으로 남겨 주세요.
+기능 요청·오류 제보는 인스타그램 [@nbfitst](https://www.instagram.com/nbfitst/) DM으로 남겨 주세요.
 모든 요청에 답하거나 반영하지 못할 수 있습니다.
